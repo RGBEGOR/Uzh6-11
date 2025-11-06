@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Социальная политика и этапы её реализации</title>
+  <link rel="shortcut icon" href="img/ico.png" type="image/png">
+  <style>
+    :root{
+      --bg:#0f1b2b; --card:#13243a; --text:#eaf0f8; --muted:#b7c3d6; --gold:#d4af37;
+      --shadow:0 8px 22px rgba(0,0,0,.35); --good:#51d68a; --bad:#ff6b6b;
+    }
+    *{box-sizing:border-box}
+    html,body{overflow-x:hidden}
+    body{
+      font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin:0; padding:0;
+      background:url('./img/BG.png') no-repeat center/cover fixed;
+      background-color:var(--bg); color:var(--text);
+    }
+    header{background-color:var(--bg); color:#fff; padding:20px; text-align:center; margin-bottom:20px;
+      border-bottom:1px solid rgba(212,175,55,.35); position:sticky; top:0; z-index:5}
+    header img{width:65px; margin-right:10px; vertical-align:middle}
+    header h1{display:inline-block; font-size:22px; margin:0; line-height:1.25}
+
+    .container{padding:20px; max-width:900px; margin:0 auto; background:var(--card);
+      border-radius:10px; box-shadow:var(--shadow)}
+
+    h2{color:#fff; margin-top:20px; font-size:25px; position:relative}
+    h2::after{content:""; display:block; height:3px; width:84px; margin-top:8px;
+      background:linear-gradient(90deg,transparent,var(--gold),transparent); border-radius:999px}
+    p{font-size:18px; line-height:1.6}
+    .muted{color:var(--muted)}
+    ul{margin:8px 0 0 20px; font-size:18px}
+    ul li{margin:6px 0}
+    .grid-2{display:grid; grid-template-columns:repeat(2,1fr); gap:14px}
+    @media (max-width:880px){.grid-2{grid-template-columns:1fr}}
+
+    .card{background:#0f2136; border:1px solid rgba(212,175,55,.18); border-radius:12px; padding:14px}
+    .callout{border:1px solid rgba(212,175,55,.35); background:#0a1524; border-left:4px solid var(--gold);
+      border-radius:10px; padding:12px 14px; margin:12px 0}
+    .callout h3{margin:0 0 6px 0; font-size:18px; color:var(--gold); letter-spacing:.3px}
+
+    .image-container{text-align:center; margin:16px 0}
+    .image-container img{max-width:100%; height:auto; border-radius:10px;
+      transition:transform .3s ease, box-shadow .3s ease; box-shadow:0 6px 16px rgba(0,0,0,.35)}
+    .image-container img:hover{transform:scale(1.04); box-shadow:0 14px 28px rgba(0,0,0,.45)}
+    .image-container .caption{margin-top:8px; font-size:14px; color:var(--muted)}
+
+    /* Таймлайн */
+    .timeline{position:relative; display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+      gap:14px; margin:8px 0}
+    .timeline::before{content:""; position:absolute; left:0; right:0; top:22px; height:3px;
+      background:linear-gradient(90deg,transparent,var(--gold),transparent); opacity:.9; border-radius:999px}
+    .tl-item{position:relative; padding-top:36px}
+    .tl-dot{position:absolute; top:14px; left:50%; transform:translateX(-50%);
+      width:14px; height:14px; border-radius:50%; background:var(--gold); box-shadow:0 0 0 4px rgba(212,175,55,.2)}
+    .tl-date{font-size:14px; color:var(--muted); margin-bottom:2px; text-align:center}
+    .tl-title{font-weight:700; text-align:center}
+    .tl-text{font-size:15px; color:var(--muted); text-align:center}
+
+    @media (max-width:700px){
+      .container{padding:16px}
+      h2{font-size:22px}
+      p,ul{font-size:17px}
+      .timeline::before{display:none}
+      .tl-item{padding:0 0 0 22px; border-left:3px solid rgba(212,175,55,.35); margin-left:6px}
+      .tl-dot{left:0; top:6px; transform:none}
+      .tl-date,.tl-title,.tl-text{text-align:left}
+    }
+
+    .form-control{width:100%; padding:10px 12px; border-radius:8px; border:1px solid rgba(212,175,55,.35);
+      background:#0a1524; color:var(--text)}
+    .btn{padding:10px 14px; background:transparent; border-radius:8px; border:1px solid var(--gold);
+      color:var(--text); cursor:pointer; transition:.2s ease; display:inline-flex; align-items:center}
+    .btn:hover{background:rgba(212,175,55,.1); transform:translateY(-1px)}
+    .q-row{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:10px; align-items:center}
+    .q-feedback{margin-top:6px; font-size:.95rem}
+    .ok{color:var(--good); font-weight:600}
+    .bad{color:var(--bad); font-weight:600}
+
+    footer{text-align:center; padding:10px; background-color:var(--bg); color:#fff;
+      margin-top:20px; border-top:1px solid rgba(212,175,55,.35)}
+
+    section{will-change:transform,opacity}
+    .reveal{opacity:0; transform:translateY(14px); transition:opacity .55s ease, transform .6s ease}
+    .reveal.inview{opacity:1; transform:none}
+  </style>
+</head>
+<body>
+<header>
+  <img src="./img/LOGO.png" alt="Логотип">
+  <h1>3.6-3.7. Социальная политика и этапы её реализации</h1>
+</header>
+
+<div class="container">
+
+  <!-- Стартовые условия -->
+  <section>
+    <h2>Канун независимости: стартовые условия</h2>
+    <div class="card">
+      <ul>
+        <li><em>Cоциальная напряжённость</em> в конце 1980-х – начале 1990-х.</li>
+        <li>Рост населения: <strong>+2,8% в год</strong>; к 1991 г. — <strong>20,7 млн</strong>. (в 2018 г. — <strong>32,65 млн</strong>, 50,6% городских).</li>
+        <li>Несоответствие рабочей занятости демографии → безработица, падение доходов.</li>
+        <li>Инфраструктура (село): чистая питьевая вода — <strong>≈5%</strong>, проточная — <strong>&gt;50%</strong>, природный газ — <strong>≈17%</strong>.</li>
+        <li><strong>60%</strong> школ и больниц — в неприспособленных зданиях.</li>
+      </ul>
+    </div>
+    <div class="image-container">
+      <img src="./img/K1.png" alt="Социальные условия">
+      <div class="caption">быстрый прирост населения при дефиците рабочих мест и базовых услуг.</div>
+    </div>
+  </section>
+
+  <!-- Концепция -->
+  <section>
+    <h2>Концепция: как строилась социальная политика</h2>
+    <div class="grid-2">
+      <div class="card">
+        <ul>
+          <li>Правовые гарантии в Конституции и законах; «пять принципов» как основа переходного периода.</li>
+          <li><strong>Индексация</strong> минимальной зарплаты и регулярное опережающее повышение базовых выплат.</li>
+          <li>Защита внутреннего рынка: контроль экспорта, высокие пошлины на критические товары, нормированная продажа.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <ul>
+          <li><strong>Адресная поддержка</strong> уязвимых: пенсионеры, инвалиды, многодетные и малоимущие семьи, безработные, учащиеся.</li>
+          <li>Механизм доходных гарантий → удержание покупательной способности домохозяйств.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Семья и дети -->
+  <section>
+    <h2>Семья и дети: адресная помощь</h2>
+    <div class="card">
+      <ul>
+        <li><strong>1994</strong>: единое пособие для всех семей с детьми (назначение на сходах граждан махалли).</li>
+        <li><strong>1996</strong>: повышение ежемесячных пособий на детей (градация по числу детей от 30% до 120% МЗП).</li>
+        <li><strong>1997</strong>: для нуждающихся — 50–175% МЗП в зависимости от количества детей; 1-классники — бесплатные учебники; тёплая зимняя одежда для младших классов из малоимущих семей.</li>
+        <li><strong>2007</strong> — «Год социальной защиты»: обновлены принципы адресности на уровне органов самоуправления.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Пожилые и инвалиды -->
+  <section>
+    <h2>Пожилые и инвалиды: адресные сервисы</h2>
+    <div class="grid-2">
+      <div class="card">
+        <ul>
+          <li><strong>2005</strong> — «Год здоровья»: ремонт домов ~2 тыс. одиноких престарелых, материальная помощь.</li>
+          <li><strong>2006–2010</strong>: программа адресной защиты (Фонд «Нуроний», дома «Саховат», «Мурувват», медосмотры).</li>
+          <li><strong>2015</strong> — «Год уважения и почитания старших»: расширение соц- и медуслуг, пенсий и льгот ветеранам.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <ul>
+          <li>Ежегодно к <strong>9 мая</strong> — поощрения и поддержка ветеранов (в 2017 г. — денежные премии, жильё, льготы).</li>
+        </ul>
+        <p class="muted">Фокус — не только выплаты, но и доступ к лечению, санаторно-курортной реабилитации.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Мать и ребёнок -->
+  <section>
+    <h2>Здоровье матери и ребёнка</h2>
+    <div class="grid-2">
+      <div class="card">
+        <ul>
+          <li>Госсистема <strong>«Скрининг матери и ребёнка»</strong>: раннее выявление патологий.</li>
+          <li><strong>2009–2013</strong>: программа по репродуктивному здоровью, ~100% охват вакцинацией детского населения.</li>
+          <li>Многопрофильные центры, <strong>≈3000 СВП</strong> по районам.</li>
+          <li><strong>2016</strong> — «Год здоровой матери и ребёнка».</li>
+        </ul>
+      </div>
+      <div class="card">
+        <ul>
+          <li><strong>2015</strong>: ВОЗ — ~<strong>92%</strong> новорожденных — абсолютно здоровы; улучшение позиций в рейтингах по заботе о детях.</li>
+          <li>Продолжительность жизни ↑: в целом 67→74 лет; мужчины 66→70, женщины 72→76.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="image-container">
+      <img src="./img/K2.png" alt="Здоровье матери и ребёнка">
+      <div class="caption">Системные меры → лучшая выживаемость и здоровье детей, рост ожидаемой продолжительности жизни.</div>
+    </div>
+  </section>
+
+  <!-- Жильё -->
+  <section>
+    <h2>Жильё и село: типовые проекты и льготное кредитование</h2>
+    <div class="card">
+      <ul>
+        <li><strong>1989–1990</strong>: дополнительно выделены земли &gt;1,5 млн семей; 700 тыс. — приусадебные участки.</li>
+        <li><strong>2009–2016</strong>: около <strong>70 тыс.</strong> типовых сельских домов; улучшены условия у <strong>&gt;83,5 тыс.</strong> семей.</li>
+        <li><strong>21.10.2016</strong>: программа <strong>2017–2021</strong> по доступному сельскому жилью (улучшенные льготные кредиты, энергоэффективность, 1–3-этажные проекты).</li>
+        <li>С <strong>2017</strong> г.: доступное жильё для военнослужащих, молодых учёных, сотрудников МВД и граждан без жилья.</li>
+      </ul>
+    </div>
+    <div class="image-container">
+      <img src="./img/K3.png" alt="Жилищные программы">
+      <div class="caption">От участков и инфраструктуры — к массовому доступному жилью нового типа.</div>
+    </div>
+  </section>
+
+  <!-- Пояснение терминов -->
+  <section>
+    <h2>Пояснение терминов</h2>
+    <div class="grid-2">
+      <div class="callout">
+        <h3>Скрининг</h3>
+        <p>Массовое обследование населения для раннего выявления заболеваний с помощью специальных методов.</p>
+      </div>
+      <div class="callout">
+        <h3>Инфраструктура</h3>
+        <p>Комплекс вспомогательных услуг и объектов (дороги, вода, газ, соцсфера), обеспечивающих нормальные условия жизни и производства.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Мини-таймлайн -->
+  <section id="timeline">
+    <h2>Мини-таймлайн ключевых шагов</h2>
+    <div class="card">
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-dot"></span>
+          <div class="tl-date">1994</div>
+          <div class="tl-title">Единое пособие</div>
+          <div class="tl-text">Назначение через махалли.</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-dot"></span>
+          <div class="tl-date">1996</div>
+          <div class="tl-title">Рост детпособий</div>
+          <div class="tl-text">Градация 30–120% МЗП.</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-dot"></span>
+          <div class="tl-date">1997</div>
+          <div class="tl-title">50–175% МЗП</div>
+          <div class="tl-text">Нуждающимся по числу детей; учебники и одежда.</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-dot"></span>
+          <div class="tl-date">2005</div>
+          <div class="tl-title">Год здоровья</div>
+          <div class="tl-text">Ремонт, медпомощь пожилым.</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-dot"></span>
+          <div class="tl-date">2006–2010</div>
+          <div class="tl-title">Адресная защита</div>
+          <div class="tl-text">«Нуроний», «Саховат», «Мурувват».</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-dot"></span>
+          <div class="tl-date">2009–2013</div>
+          <div class="tl-title">Репрод. здоровье</div>
+          <div class="tl-text">Скрининг, вакцинация.</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-dot"></span>
+          <div class="tl-date">2016</div>
+          <div class="tl-title">Мать и ребёнок</div>
+          <div class="tl-text">Год, + программа жилья 2017–2021.</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-dot"></span>
+          <div class="tl-date">2017</div>
+          <div class="tl-title">Поддержка ветеранов</div>
+          <div class="tl-text">Премии, жильё, льготы.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Мини-практикум -->
+  <section id="quiz">
+    <h2>Мини-практикум: фиксируем главное</h2>
+    <div class="card">
+
+      <div class="q-item">
+        <p><strong>1.</strong> Какая доля сельского населения была обеспечена <em>природным газом</em> на старте реформ?</p>
+        <div class="q-row">
+          <input id="q1" type="text" class="form-control" placeholder="Напр.: 17%">
+          <button class="btn" onclick="checkQ1()">Проверить</button>
+        </div>
+        <div id="q1fb" class="q-feedback"></div>
+      </div>
+
+      <hr style="border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.6),transparent);margin:12px 0;">
+
+      <div class="q-item">
+        <p><strong>2.</strong> В каком году введено <em>единое пособие</em> для всех семей с детьми?</p>
+        <div class="q-row">
+          <input id="q2" type="text" class="form-control" placeholder="Год (напр.: 1994)">
+          <button class="btn" onclick="checkQ2()">Проверить</button>
+        </div>
+        <div id="q2fb" class="q-feedback"></div>
+      </div>
+
+      <hr style="border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.6),transparent);margin:12px 0;">
+
+      <div class="q-item">
+        <p><strong>3.</strong> С какого года нуждающимся семьям с детьми назначались выплаты <em>50–175% МЗП</em>?</p>
+        <div class="q-row">
+          <input id="q3" type="text" class="form-control" placeholder="Год (напр.: 1997)">
+          <button class="btn" onclick="checkQ3()">Проверить</button>
+        </div>
+        <div id="q3fb" class="q-feedback"></div>
+      </div>
+
+      <hr style="border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.6),transparent);margin:12px 0;">
+
+      <div class="q-item">
+        <p><strong>4.</strong> Что такое <em>скрининг</em> матери и ребёнка?</p>
+        <div class="q-row">
+          <select id="q4" class="form-control">
+            <option value="">— выберите —</option>
+            <option value="true">Массовое обследование для раннего выявления патологий</option>
+            <option value="false1">Строительство новых роддомов</option>
+            <option value="false2">Введение медицинского страхования для матерей</option>
+          </select>
+          <button class="btn" onclick="checkQ4()">Проверить</button>
+        </div>
+        <div id="q4fb" class="q-feedback"></div>
+      </div>
+
+      <hr style="border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.6),transparent);margin:12px 0;">
+
+      <div class="q-item">
+        <p><strong>5.</strong> Укажите любой «год» инициативы (точное название):</p>
+        <ul class="muted" style="margin-top:0">
+          <li>«Год здоровья», «Год социальной защиты», «Год уважения и почитания старших», «Год здоровой матери и ребёнка».</li>
+        </ul>
+        <div class="q-row">
+          <input id="q5" type="text" class="form-control" placeholder="Напр.: Год социальной защиты">
+          <button class="btn" onclick="checkQ5()">Проверить</button>
+        </div>
+        <div id="q5fb" class="q-feedback"></div>
+      </div>
+
+    </div>
+    <p class="muted" style="margin-top:10px;">Подсказка: см. разделы «Семья и дети», «Пожилые», «Мать и ребёнок», «Жильё».</p>
+  </section>
+
+</div>
+
+<footer>
+  &copy; Материал подготовлен при поддержке ChatGPT 2025–2026 Leader — Соцполитика: адресные меры, здоровье, жильё, инфраструктура
+</footer>
+
+<script>
+  const norm = s => (s||'').toLowerCase()
+    .replaceAll('ё','е').replaceAll('—','-').replaceAll('–','-')
+    .replace(/\s+/g,' ').trim();
+
+  function checkQ1(){
+    const v = norm(document.getElementById('q1').value);
+    const fb = document.getElementById('q1fb');
+    if(!v){ fb.innerHTML = '<span class="bad">Введите значение.</span>'; return; }
+    const hit = /(17\s*%?|\bсемнадцать\b)/.test(v);
+    fb.innerHTML = hit
+      ? '<span class="ok">Верно!</span> Около <strong>17%</strong> сельского населения было обеспечено природным газом.'
+      : '<span class="bad">Не совсем.</span> Подумайте о числе <strong>17%</strong>.';
+  }
+
+  function checkQ2(){
+    const v = norm(document.getElementById('q2').value);
+    const fb = document.getElementById('q2fb');
+    if(!v){ fb.innerHTML = '<span class="bad">Укажите год.</span>'; return; }
+    fb.innerHTML = /1994/.test(v)
+      ? '<span class="ok">Да!</span> С <strong>1994</strong> года.'
+      : '<span class="bad">Мимо.</span> Это середина 1990-х.';
+  }
+
+  function checkQ3(){
+    const v = norm(document.getElementById('q3').value);
+    const fb = document.getElementById('q3fb');
+    if(!v){ fb.innerHTML = '<span class="bad">Укажите год.</span>'; return; }
+    fb.innerHTML = /1997/.test(v)
+      ? '<span class="ok">Точно!</span> С <strong>1997</strong> года.'
+      : '<span class="bad">Неверно.</span> Подумайте о годе после 1996.';
+  }
+
+  function checkQ4(){
+    const v = document.getElementById('q4').value;
+    const fb = document.getElementById('q4fb');
+    if(!v){ fb.innerHTML = '<span class="bad">Сделайте выбор.</span>'; return; }
+    fb.innerHTML = (v==='true')
+      ? '<span class="ok">Верно!</span> Это массовое раннее выявление патологий.'
+      : '<span class="bad">Нет.</span> Это не про строительство или страхование.';
+  }
+
+  function checkQ5(){
+    const v = norm(document.getElementById('q5').value);
+    const fb = document.getElementById('q5fb');
+    if(!v){ fb.innerHTML = '<span class="bad">Введите название «года».</span>'; return; }
+    const ok = [
+      'год здоровья','год социальной защиты',
+      'год уважения и почитания старших','год здоровой матери и ребенка','год здоровой матери и ребёнка'
+    ];
+    fb.innerHTML = ok.includes(v)
+      ? '<span class="ok">Отлично!</span> Это один из ключевых годовых приоритетов.'
+      : '<span class="bad">Не похоже.</span> Пример: «Год социальной защиты».';
+  }
+
+  // Плавное появление
+  const sections = Array.from(document.querySelectorAll('section'));
+  sections.forEach(s => s.classList.add('reveal'));
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('inview'); io.unobserve(e.target); }});
+  }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
+  sections.forEach(s => io.observe(s));
+</script>
+</body>
+</html>
+
